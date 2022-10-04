@@ -6,5 +6,5 @@ To create a new migration:
 
 Note1: menu-enabled-column is the name of the migration and you can change it as you want.
 Note2: If you get an error. Ensure that you are using the Command Prompt not the PowerShell.
-Note3: The number after -t (timestamp) parameter is the timestamp of the migration. It should be like (yyyymmddhhmmss)
+Note3: The number after -t (timestamp) parameter is the timestamp of the migration. It should be like (yyyymmddhhmm)
 3- Write the SQL command you want to execute in the up method. Put the undo SQL command in the down method.
