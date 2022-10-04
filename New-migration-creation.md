@@ -1,8 +1,8 @@
 To create a new migration:
 
-1- In the CMD, navigate to the migration folder. cd migration
+1- Open the CMD in the project root foler, navigate to (`cd migration`) the migration folder.
 
-2- Run typeorm migration:create ./menu-enabled-column -t 202211091151 --outputJs
+2- Run `typeorm migration:create ./menu-enabled-column -t 202211091151 --outputJs`
 
 Note1: menu-enabled-column is the name of the migration and you can change it as you want.
 Note2: If you get an error. Ensure that you are using the Command Prompt not the PowerShell.
